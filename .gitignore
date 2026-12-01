@@ -1,0 +1,10 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user
+.Renviron
+/doc/
+/Meta/
+*.Rout.fail
+*.new.svg
+*.Rcheck/

@@ -1,0 +1,27 @@
+Package: normref
+Title: Continuous Norming
+Version: 1.0.0
+Authors@R: c(
+	person("Klazien", "de Vries", email = "klazien.de.vries@rug.nl", role = "aut", comment = c(ORCID = "0009-0007-9302-1562")),
+ 	person("Hannah", "Heister", email = "h.m.heister@rug.nl", role = "aut", comment = c(ORCID = "0009-0001-1512-5549")),	
+ 	person("Julian", "Urban", email = "Julian.Urban@gesis.org", role = "aut", comment = c(ORCID = "0000-0001-8886-4724")),
+ 	person("Lieke", "Voncken", email = "Lieke.Voncken@tilburguniversity.edu", role = "ctb", comment = c(ORCID = "0000-0002-6710-271X")),
+ 	person("Casper", "Albers", email = "c.j.albers@rug.nl", role = "ctb", comment = c(ORCID = "0000-0002-9213-6743")),
+ 	person("Marieke", "Timmerman", email = "m.e.timmerman@rug.nl", role = c("aut", "cre"), comment = c(ORCID = "0000-0003-3480-5918")),
+ 	person("Dutch Research Council, NWO", role = c("fnd"), comment = c(GrantID = "10.61686/YHUOB23106"))
+	)
+Description: A toolbox for continuous norming of psychological and educational tests, supporting regression-based norming where norms can vary as a continuous function of age or another norm predictor. Norms are estimated using Generalized Additive Models for Location, Scale, and Shape (GAMLSS), enabling flexible modelling of the full score distribution in a normative sample. The package supports applications in psychometrics and psychological testing, and includes functions for model selection, reliability estimation, and norm calculation, including confidence intervals, and normed score precision evaluation and visualization. For more details, see Timmerman et al. (2021) <doi:10.1037/met0000348>.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends: R (>= 3.5.0)
+Imports: dplyr, foreach, gamlss, gamlss.dist, ggplot2, openxlsx2, rlang, Rdpack, stats, utils, withr, scales, lpSolve, doParallel
+RdMacros: Rdpack
+Suggests: 
+    gamlss.tr,
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.1

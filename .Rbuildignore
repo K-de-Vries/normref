@@ -1,0 +1,10 @@
+^normref\.Rproj$
+^\.Rproj\.user$
+^doc$
+^Meta$
+^data-raw$
+^tests/testthat/_snaps$
+^tests/.*\.Rout\.fail$
+^.*\.Rcheck$
+^.*\.tar\.gz$
+^cran-comments\.md$
