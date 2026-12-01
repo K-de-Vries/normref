@@ -77,6 +77,7 @@ In your own analyses, compare candidate distributions and check model fit before
  
 - [Introduction to normref](https://CRAN.R-project.org/package=normref/vignettes/intro_to_normref.html): model comparison and diagnostics, confidence intervals, reliability estimation, composite scores, new samples and truncated distributions
 - [Visualizing Normed Score Precision with normref](https://cran.r-project.org/web/packages/normref/vignettes/normed_score_precision_bootstrap.html): nonparametric bootstrap estimates of normed score sampling error and visualization of normed score precision
+
 To see the vignettes for your installed version:
  
 ```r
@@ -92,10 +93,10 @@ citation("normref")
 ```
  
 For the methodology, see:
- 
-- **GAMLSS:** Rigby, R. A., & Stasinopoulos, D. M. (2005). Generalized additive models for location, scale and shape. *Journal of the Royal Statistical Society: Series C (Applied Statistics), 54*(3), 507–554. <https://doi.org/10.1111/j.1467-9876.2005.00510.x>
-- **Free order model selection:** Voncken, L., Albers, C. J., & Timmerman, M. E. (2019). Model selection in continuous test norming with GAMLSS. *Assessment, 26*(7), 1329–1346. <https://doi.org/10.1177/1073191117715113>
+
 - **Regression-based norming tutorial:** Timmerman, M. E., Voncken, L., & Albers, C. J. (2021). A tutorial on regression-based norming of psychological tests with GAMLSS. *Psychological Methods, 26*(3), 357–373. <https://doi.org/10.1037/met0000348>
+- **Free order model selection:** Voncken, L., Albers, C. J., & Timmerman, M. E. (2019). Model selection in continuous test norming with GAMLSS. *Assessment, 26*(7), 1329–1346. <https://doi.org/10.1177/1073191117715113>
+- **GAMLSS:** Rigby, R. A., & Stasinopoulos, D. M. (2005). Generalized additive models for location, scale and shape. *Journal of the Royal Statistical Society: Series C (Applied Statistics), 54*(3), 507–554. <https://doi.org/10.1111/j.1467-9876.2005.00510.x>
 
 ## Questions and bug reports
  
