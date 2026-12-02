@@ -2,6 +2,7 @@
  
 [![CRAN version](https://www.r-pkg.org/badges/version/normref)](https://CRAN.R-project.org/package=normref)
 [![License: GPL (>= 3)](https://img.shields.io/badge/License-GPL%20%28%3E%3D%203%29-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24745248.svg)](https://doi.org/10.5281/zenodo.24745249)
  
 **Continuous norming of psychological and educational tests in R.**
  
