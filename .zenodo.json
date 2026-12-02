@@ -1,0 +1,67 @@
+{
+  "title": "normref: Continuous Norming",
+  "version": "1.0.0",
+  "description": "A toolbox for continuous norming of psychological and educational tests, supporting regression-based norming where norms can vary as a continuous function of age or another norm predictor. Norms are estimated using Generalized Additive Models for Location, Scale, and Shape (GAMLSS), enabling flexible modelling of the full score distribution in a normative sample. The package supports applications in psychometrics and psychological testing, and includes functions for model selection, reliability estimation, and norm calculation, including confidence intervals, and normed score precision evaluation and visualization. For more details, see Timmerman et al. (2021): https://doi.org/10.1037/met0000348.",
+  "creators": [
+    {
+      "name": "de Vries, Klazien",
+      "orcid": "0009-0007-9302-1562",
+      "affiliation": "University of Groningen"
+    },
+    {
+      "name": "Heister, Hannah",
+      "orcid": "0009-0001-1512-5549",
+      "affiliation": "University of Groningen"
+    },
+    {
+      "name": "Urban, Julian",
+      "orcid": "0000-0001-8886-4724",
+      "affiliation": "GESIS – Leibniz Institute for the Social Sciences"
+    },
+    {
+      "name": "Timmerman, Marieke",
+      "orcid": "0000-0003-3480-5918",
+      "affiliation": "University of Groningen"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Voncken, Lieke",
+      "orcid": "0000-0002-6710-271X",
+      "affiliation": "Tilburg University",
+      "type": "Other"
+    },
+    {
+      "name": "Albers, Casper",
+      "orcid": "0000-0002-9213-6743",
+      "affiliation": "University of Groningen",
+      "type": "Other"
+    }
+  ],
+  "license": "GPL-3.0-or-later",
+  "keywords": [
+    "R package",
+    "continuous norming",
+    "psychometrics",
+    "educational testing",
+    "psychological testing",
+    "norming",
+    "GAMLSS",
+    "regression-based norming"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1037/met0000348",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "grants": [
+    {
+      "id": "10.61686/YHUOB23106",
+      "funder": {
+        "name": "Dutch Research Council (NWO)"
+      }
+    }
+  ]
+}
